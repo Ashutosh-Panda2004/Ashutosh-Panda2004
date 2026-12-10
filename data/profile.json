@@ -2,13 +2,13 @@
   "name": "Ashutosh Panda",
   "username": "Ashutosh-Panda2004",
   "created_at": "2023-05-11T04:45:20Z",
-  "public_repos": 100,
+  "public_repos": 101,
   "followers": 11,
   "following": 3,
   "stars": 3,
   "languages": {
-    "TypeScript": 2696401,
-    "JavaScript": 868238,
+    "TypeScript": 2727908,
+    "JavaScript": 870095,
     "Go": 717573,
     "CSS": 264255,
     "HTML": 163742,
@@ -17,8 +17,8 @@
     "C++": 19247,
     "Shell": 5912,
     "PowerShell": 5569,
-    "Makefile": 2857,
-    "Dockerfile": 1514,
+    "Makefile": 3140,
+    "Dockerfile": 2056,
     "EJS": 1367
   }
 }
