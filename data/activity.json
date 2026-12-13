@@ -1,12 +1,12 @@
 {
-  "commits": 521,
-  "pull_requests": 351,
-  "issues": 73,
+  "commits": 522,
+  "pull_requests": 352,
+  "issues": 86,
   "reviews": 145,
   "repos": [
     [
       "checkstyle",
-      132
+      133
     ],
     [
       "Fineract",
