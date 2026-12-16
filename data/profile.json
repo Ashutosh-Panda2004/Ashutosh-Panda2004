@@ -7,18 +7,18 @@
   "following": 3,
   "stars": 3,
   "languages": {
-    "TypeScript": 2761391,
-    "JavaScript": 870496,
+    "TypeScript": 2841713,
+    "JavaScript": 872788,
     "Go": 717573,
-    "CSS": 264255,
-    "HTML": 163742,
+    "CSS": 266411,
+    "HTML": 164883,
     "Java": 98911,
     "Python": 68146,
     "C++": 19247,
     "Shell": 5912,
     "PowerShell": 5569,
-    "Makefile": 3140,
-    "Dockerfile": 2056,
+    "Makefile": 3141,
+    "Dockerfile": 2088,
     "EJS": 1367
   }
 }
