@@ -1,12 +1,7 @@
 {
   "username": "Ashutosh-Panda2004",
-  "fetched_at": "2026-12-20T10:53:59.518265+00:00",
+  "fetched_at": "2026-12-21T13:07:26.453980+00:00",
   "days": [
-    {
-      "date": "2025-12-21",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-22",
       "count": 0,
@@ -1824,19 +1819,24 @@
     },
     {
       "date": "2026-12-20",
-      "count": 0,
-      "level": 0
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-21",
+      "count": 1,
+      "level": 1
     }
   ],
   "stats": {
-    "total": 1387,
-    "current_streak": 23,
+    "total": 1389,
+    "current_streak": 25,
     "longest_streak": 59,
     "best_day": {
       "date": "2026-12-15",
       "count": 101
     },
-    "active_days": 100,
+    "active_days": 102,
     "busiest_weekday": "Tuesday",
     "monthly": {
       "2025-12": 0,
@@ -1851,11 +1851,11 @@
       "2026-09": 89,
       "2026-10": 481,
       "2026-11": 274,
-      "2026-12": 413
+      "2026-12": 415
     },
     "range": [
-      "2025-12-21",
-      "2026-12-20"
+      "2025-12-22",
+      "2026-12-21"
     ]
   }
 }
