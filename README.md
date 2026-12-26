@@ -38,5 +38,14 @@
 
 <br><br>
 
+<a href="https://growthlog-zrau.onrender.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://growthlog-zrau.onrender.com/api/public/heatmap.svg?theme=dark" />
+    <img src="https://growthlog-zrau.onrender.com/api/public/heatmap.svg" width="860" alt="Consistency heatmap from GrowthLog: study, training and daily logs" />
+  </picture>
+</a>
+
+<br><br>
+
 </div>
 
